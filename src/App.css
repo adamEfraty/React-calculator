@@ -1,0 +1,9 @@
+.prev {
+  color: red;
+}
+
+.solution {
+  min-height: 20px;
+  margin: 2px;
+  border: 1px solid rgba(10, 10, 10, 0.623);
+}
